@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="36.5" height="36.5" viewBox="0 0 36.5 36.5">
+  <g id="noun_status_confirmed_244237" data-name="noun_status confirmed_244237" transform="translate(-3.75 -3.75)" opacity="0.5">
+    <g id="Group_48" data-name="Group 48" transform="translate(4 4)">
+      <g id="Group_47" data-name="Group 47" transform="translate(0)">
+        <circle id="Ellipse_32" data-name="Ellipse 32" cx="1" cy="1" r="1" transform="translate(4 4)"/>
+        <circle id="Ellipse_33" data-name="Ellipse 33" cx="1" cy="1" r="1" transform="translate(10 4)"/>
+        <circle id="Ellipse_34" data-name="Ellipse 34" cx="1" cy="1" r="1" transform="translate(7 4)"/>
+        <path id="Path_73" data-name="Path 73" d="M38.435,40H5.565A1.57,1.57,0,0,1,4,38.435V5.565A1.57,1.57,0,0,1,5.565,4h32.87A1.57,1.57,0,0,1,40,5.565v32.87A1.57,1.57,0,0,1,38.435,40ZM5.565,4.783a.785.785,0,0,0-.783.783v32.87a.785.785,0,0,0,.783.783h32.87a.785.785,0,0,0,.783-.783V5.565a.785.785,0,0,0-.783-.783Z" transform="translate(-4 -4)" stroke="#000" stroke-width="0.5"/>
+        <path id="Path_74" data-name="Path 74" d="M66,65H34c-.6,0-1-.2-1-.5s.4-.5,1-.5H66c.6,0,1,.2,1,.5S66.6,65,66,65Z" transform="translate(-32 -37.523)"/>
+        <path id="Path_75" data-name="Path 75" d="M59.5,70.1h-19a.5.5,0,0,1,0-1h19a.5.5,0,0,1,0,1Z" transform="translate(-32 -40.251)"/>
+        <rect id="Rectangle_152" data-name="Rectangle 152" width="34" height="1" transform="translate(1 9)"/>
+        <g id="Group_46" data-name="Group 46" transform="translate(6 7.294)">
+          <path id="Path_76" data-name="Path 76" d="M6.03,3.1,3.416,5.542a.128.128,0,0,1-.1.035.21.21,0,0,1-.139-.035L2.3,4.671a.173.173,0,1,1,.244-.244l.767.767L5.786,2.858a.168.168,0,0,1,.244,0c.1.07.07.174,0,.244M4.183,0A4.183,4.183,0,1,0,8.366,4.183,4.2,4.2,0,0,0,4.183,0" transform="translate(7.817 7.817)"/>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>

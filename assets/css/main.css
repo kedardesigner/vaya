@@ -1,0 +1,640 @@
+@import url("../../assets/libraries/bootstrap-4.5.3/css/bootstrap.min.css");
+@import url("../../assets/libraries/font-awesome-4/css/font-awesome.min.css");
+@import url("../../assets/libraries/owl-carousel/dist/assets/owl.carousel.min.css");
+@import url("../../assets/libraries/owl-carousel/dist/assets/owl.theme.default.min.css");
+@import url("../../assets/libraries/wow/css/animate.css");
+@import url("../../assets/libraries/reset-css/reset.css");
+@import url("../../assets/libraries/browser-upgrade/browser-upgrade.css");
+@import url("../../assets/libraries/back-top/css/back-top.css");
+
+@font-face {
+  font-family: 'OpenSans Regular';
+  font-stretch: normal;
+  font-style: normal;
+  src: url("../fonts/Open_Sans/OpenSans-Regular.ttf");
+}
+
+@font-face {
+  font-family: 'OpenSans Bold';
+  font-stretch: normal;
+  font-style: normal;
+  src: url("../fonts/Open_Sans/OpenSans-Bold.ttf");
+}
+ 
+@font-face {
+  font-family: 'OpenSans ExtraBold';
+  font-stretch: normal;
+  font-style: normal;
+  src: url("../fonts/Open_Sans/OpenSans-ExtraBold.ttf");
+}
+
+:root {
+	--color-primary: #807A52;
+	--color-green: #AEC148;
+	--bg-lggreen: #E3E8CC;
+	--bg-green-20: #76774D;
+	--bg-white: #ffffff;
+	--bg-transperant: transparent;
+	--color-black: #111111;
+	--color-darkgray: #707070;
+	--radius-10: 10px;
+	--radius-30: 30px;
+	--font-open-reg: 'OpenSans Regular';
+	--font-open-bold: 'OpenSans Bold';
+	--font-avenir-book: 'Avenir Book';
+	--font-avenir-roman: 'Avenir Roman';
+	--font-avenir-black: 'Avenir Black';
+	--font-helvetica: 'Helvetica';
+}
+.bg-lggreen {
+	background-color: var(--bg-mdgreen);
+}
+
+/* owl-theme S */
+	.owl-theme .owl-nav {
+    position: absolute;
+    top: 45%;
+    width: 100%;
+    margin-top: 0;
+	}
+
+	.owl-theme .owl-nav .owl-prev, .owl-theme .owl-nav .owl-next {
+		font-size: 44px;
+		line-height: 0;
+		color: #ffffff;
+		opacity: 0.3;
+		-webkit-transition: all 0.5s ease-in-out;
+		-khtml-transition: all 0.5s ease-in-out;
+		-moz-transition: all 0.5s ease-in-out;
+		-ms-transition: all 0.5s ease-in-out;
+		-o-transition: all 0.5s ease-in-out;
+		transition: all 0.5s ease-in-out;
+	}
+
+	.owl-theme .owl-nav .owl-prev:hover, .owl-theme .owl-nav .owl-next:hover {
+		opacity: 1;
+	}
+
+	.owl-theme .owl-nav .owl-next {
+    position: absolute;
+    right: -60px;
+	}
+
+	@media (max-width:1200px) {
+    .owl-theme .owl-nav .owl-next {
+        right: 0;
+    }
+	}
+
+	.owl-theme .owl-nav .owl-prev {
+    position: absolute;
+    left: -60px;
+	}
+
+	@media (max-width:1200px) {
+    .owl-theme .owl-nav .owl-prev {
+        left: 0;
+    }
+	}
+
+	.owl-theme .owl-dots {
+		margin: 15px 0px 0px 0px;
+	}
+
+	.owl-theme .owl-dots button:focus,
+	.owl-theme .owl-dots button:hover {
+		outline: unset;
+	} 
+	.owl-theme .owl-item .item {
+		width: 100% !important;
+	}
+
+	.owl-theme .owl-nav [class*=owl-], .owl-theme .owl-nav [class*=owl-]:hover{
+		background-color: transparent;
+		margin: 0;
+		padding: 0;
+	}
+
+	.owl-theme .owl-dots .owl-dot span{
+		width: 10px;
+	}
+
+	.owl-theme .owl-dots .owl-dot.active span, .owl-theme .owl-dots .owl-dot:hover span{
+		background: #111111;
+	}
+
+	.owl-theme .owl-nav.disabled+.owl-dots{
+		position: relative;
+		margin-top: 20px;
+	}
+/* owl-theme E */
+
+
+/* Global CSS S */
+
+	.form-control:focus,
+	button:focus {
+		box-shadow: none !important;
+	}
+
+	.bg-dark {
+		background-color: #000000 !important;
+	}
+
+	.bg-gray {
+		background-color: #eaeaea !important;
+	}	
+	
+	.bg-lightGereen {
+		background-color: var(--bg-lggreen);
+	}
+
+	html, body {
+		background-color: #FFF;
+	}
+	html {
+		height: 100%;
+	}
+	body {
+		font-family: var(--font-open-reg);
+		min-height: 100%;
+		display: -webkit-box;
+		display: -ms-flexbox;
+		display: flex;
+		-webkit-box-orient: vertical;
+		-webkit-box-direction: normal;
+		-ms-flex-direction: column;
+		flex-direction: column;
+	}
+	#wrapper {
+		background-color: #ffffff;
+		flex: 1 0 auto;
+		display: flex;
+		flex-direction: column;
+	}
+	.navbar-toggler-icon {
+		background-image: url(../images/nav-toggle.svg);
+	}
+	.navbar-toggler:focus {
+		outline: none;
+	}
+	.btn_primary {
+		font-family: var(--font-open-reg);
+		font-size: 21px;
+		color: var(--color-black);
+		border: none;
+		border-radius: 0;
+		border-bottom: 2px solid #000000;
+	}
+	input.form-control {
+		height: 58px;
+		background: #FFFFFF;
+		border: 1px solid #C8C8C8;
+		border-radius: 3px;
+		padding: 15px 20px;
+		color: #a4a7ab;
+		font-size: 19px;
+	}
+	.form-control:focus,
+	input:focus {
+		color: #a4a7ab;
+    border-color: #C8C8C8;
+    background-color: var(--bg-transperant);
+	}
+	input:-webkit-autofill {
+    -webkit-box-shadow: 0 0 0 50px #fff inset;
+    -webkit-text-fill-color: #a4a7ab;
+	}
+	.formCheckBox-grp .formCheckBox-option input[type="checkbox"] {
+		visibility: visible !important;
+		opacity: 0;
+		padding: 0;
+		-webkit-appearance: none;
+		margin: 0;
+		width: 25px;
+		height: 25px;
+		outline: 0;
+		z-index: 99;
+	}
+	.formCheckBox-grp .formCheckBox-option {
+		position: relative;
+		display: inline-flex;
+		align-items: flex-start;
+	}
+	.formCheckBox-grp .formCheckBox-option label {
+		padding-left: 10px;
+		font-size: 14px !important;
+		position: relative;
+		cursor: pointer;
+	}
+	.formCheckBox-grp .formCheckBox-option label:before,
+	.formCheckBox-grp .formCheckBox-option label:after {
+		content: '';
+		position: absolute;
+		top: 0;
+	}
+	.formCheckBox-grp .formCheckBox-option input[type="checkbox"]:not(:checked) + label:before,
+	.formCheckBox-grp .formCheckBox-option input[type="checkbox"]:not(:checked) + label:after,
+	.formCheckBox-grp .formCheckBox-option input[type="checkbox"]:checked + label:before,
+	.formCheckBox-grp .formCheckBox-option input[type="checkbox"]:checked+label:after {
+		position:absolute;
+		top:-3px;
+		margin: auto;
+	}
+	.formCheckBox-grp .formCheckBox-option input[type="checkbox"]:not(:checked) + label:before,
+	.formCheckBox-grp .formCheckBox-option input[type="checkbox"]:checked + label:before {
+		width: 22px;
+		height: 22px;
+		border: 1px solid black;
+		left: -23px;
+	}
+	.formCheckBox-grp .formCheckBox-option input[type="checkbox"]:not(:checked) + label:after,
+	.formCheckBox-grp .formCheckBox-option input[type="checkbox"]:checked+label:after {
+		background-image: url(../images/check.svg);
+		background-size: cover;
+		background-position: center;
+		background-repeat: no-repeat;
+		width: 13px;
+		height: 13px;
+		left: -18px;
+		margin: auto;
+		opacity: 0;
+		top: 2px;
+	}
+	.formCheckBox-grp .formCheckBox-option input[type="checkbox"]:checked+label:after {
+		opacity: 1;
+	}
+
+/* Global CSS S */
+
+
+/*
+====================================================
+	Header Section
+====================================================
+*/
+
+/* Header Section S */
+
+	/* Header Menu Section S */
+		header {
+			/*position: fixed;
+			top: 0;
+			right: 0;
+			left: 0;
+			z-index: 999;*/
+			width: 100%;
+		}
+		header .header-section {
+			background-color: var(--bg-lggreen);
+			height: 90px;
+			width: 100%;
+			position: relative;
+			box-shadow: 0px 1px 3px #00000029;
+			-webkit-transition: position 750ms;
+			-moz-transition: position 750ms;
+			-ms-transition: position 750ms;
+			-o-transition: position 750ms;
+			transition: position 750ms;
+		}
+		.main_header {
+		  box-shadow: 0px 1px 3px rgba(0, 0, 0, 0.1607843137254902);
+		  z-index: 999;
+		}
+		.header-navbar {
+			overflow: hidden;
+			height: 90px;
+			padding: 0;
+			-webkit-transition: all 500ms ease-in-out;
+			-khtml-transition: all 500ms ease-in-out;
+			-moz-transition: all 500ms ease-in-out;
+			-ms-transition: all 500ms ease-in-out;
+			-o-transition: all 500ms ease-in-out;
+			transition: all 500ms ease-in-out;
+		}
+		.navbar-logo,
+		.navbar-title,
+		.header-menu  {
+			width: 33%;
+		}
+		.navbar-logo .navbar-brand {
+		  width: 151px;
+		  height: 40px;
+		}
+		.navbar-logo .navbar-brand {
+			padding: 0;
+			margin: 0;
+			display: block;
+		}
+		.navbar-logo .navbar-brand img {
+		  width: 90%;
+		  height: 90%;
+		  display: block;
+		  object-fit: cover;
+		} 
+		.navbar-title .title {
+		  font-family: var(--font-open-reg);
+		  font-weight: 500;
+		  font-size: 25px;
+		  margin: 0;
+		  text-align: center;
+		}
+		.header-menu {
+			position: relative;
+		}
+		.navbar-img .navbar-link {
+			width: 34px;
+			height: 34px;
+			display: block;
+		}
+		.navbar-item.navbar-img {
+		  padding: 0 32px 0 0;
+		}
+		.header-menu .navbar-list {
+			padding-right: 50px;
+		}
+		.header-menu .navbar-list .navbar-item:last-child {
+			padding-right: 0;
+		}
+		.navbar-img .navbar-link img {
+			object-fit: contain;
+			display: block;
+	    width: 100%;
+	    height: 100%;
+	    opacity: 0.6;
+		}
+		.navbar-img .navbar-link:hover img,
+		.navbar-img .navbar-link:focus img,
+		.navbar-img .navbar-link:active img {
+			opacity: 1;
+		}
+		.header-section .navbar-item .navbar-link {
+			font-family: var(--font-avenir-book);
+			font-weight: normal; 
+			line-height:  115%;
+			display: block;
+			text-align: center;
+			letter-spacing: 0px;
+			color: #707070;
+		}
+		.navbar-item .navbar-link {
+			text-decoration: none;
+			position: relative;
+		}
+		.navbar-item .navbar-text {
+			font-size: 14px;
+			padding: 0;
+			margin-left: 38px;
+		}
+		.header-wrap {
+			width: 100%;
+			position: relative;
+			display: -ms-flexbox;
+			display: flex;
+			-ms-flex-wrap: wrap;
+			flex-wrap: wrap;
+			-ms-flex-align: center;
+			align-items: center;
+			-ms-flex-pack: justify;
+			justify-content: space-between;
+		} 
+		.navbar-logo {
+			padding: 30px;
+		}
+		.navbar_cart {
+			padding: 30px;
+			background-color: var(--color-green);
+			-webkit-transition: all 0s ease-in-out;
+			-khtml-transition: all 0s ease-in-out;
+			-moz-transition: all 0s ease-in-out;
+			-ms-transition: all 0s ease-in-out;
+			-o-transition: all 0s ease-in-out;
+			transition: all 0s ease-in-out;
+		}
+	/* Header Menu Section E */
+
+/* Header Section E */
+
+/*
+====================================================
+	Footer Section
+====================================================
+*/
+
+	/* Footer Section S */
+		footer.main_footer {
+			background: #f3f3f3;
+		}
+		.footer-copyright {
+		  padding: 18px 0;
+		}
+		.footer-copyright .content {
+			letter-spacing: 0px;
+			color: #949494;
+			opacity: 1;
+			font: normal normal normal 18px/24px var(--font-open-reg);
+		}
+	/* Footer Section E */
+
+/*
+====================================================
+	Home Page
+====================================================
+*/
+
+
+
+/*
+====================================================
+	Login Page
+====================================================
+*/
+	.login_wrapper .login_left {
+	  padding: 90px 0;
+	}	
+	.login_left,
+	.login_right {
+		width: 50%;
+	}
+	.login_right {
+		background-image: url('../images/login_left_banner.png');
+		background-repeat: no-repeat;
+		background-position: center;
+		background-size: cover;
+		height: 100vh;
+	}
+	.login_form_lbl {
+		margin-bottom: 10px;
+		letter-spacing: 0px;
+		color: #000000;
+		line-height: 140%;
+		font-size: 19px;
+	}
+	.login_lt_sc {
+		margin: auto;
+	}
+	.login_lt_title .title {
+		font-size: 35px;
+		margin: 0;
+	}
+	.login_lt_logo {
+		margin-bottom: 60px;
+	}
+	.login_lt_title {
+	  margin-bottom: 60px;
+	}
+	.forgot_pwd a {
+	  color: var(--color-green);
+	}
+	.login_form .btn {
+	  margin-top: 20px;
+	  display: block;
+	  padding: 15px 30px !important;
+	}
+	.frs_lgn_head {
+		background-color: #f1f3e5;
+		padding: 35px 0;
+	}
+	.frs_lgn_content {
+		padding: 60px 0;
+	}
+
+/*
+====================================================
+	First Login Page Page
+====================================================
+*/
+		.lgn_head_label .title {
+		  color: rgb(0 0 0 / 50%);
+		  letter-spacing: 0px;
+		  font-size: 15px;
+		  display: block;
+		  line-height: 130%;
+		  word-break: break-word;
+		  padding-right: 15px;
+		}
+		.lgn_head_detail .content {
+		  color: #000;
+		  font-size: 15px;
+		  display: block;
+		  line-height: 130%;
+		  word-break: break-word;
+		}
+		.lgn_head_wrpapper {
+		  display: -ms-flexbox;
+		  display: flex;
+		  -ms-flex-direction: row;
+		  flex-direction: row;
+		  -ms-flex-align: start;
+		  align-items: flex-start;
+		  width: 100%;
+		}
+		.lgn_head_row {
+		  display: -ms-flexbox;
+		  display: flex;
+		  -ms-flex-direction: row;
+		  flex-direction: row;
+		  width: 100%;
+		  -ms-flex-align: startt;
+		  align-items: flex-start;
+		  padding: 2px 0;
+		}
+		.lgn_head_label {
+		  width: 40%;
+		}
+		.lgn_head_detail {
+			width: 60%;
+		}
+		.lgn_head_grp {
+			padding-right: 10px;
+			padding-left: 10px;
+		}
+		.head_col_one {
+			width: 30%;
+		}
+		.head_col_one .lgn_head_label {
+		  width: 64%;
+		}
+		.head_col_one .lgn_head_detail {
+		  width: 36%;
+		}
+		.head_col_two {
+		  width: 18%;
+		}
+		.head_col_two .lgn_head_label {
+		  width: 70%;
+		}
+		.head_col_two .lgn_head_detail {
+		  width: 30%;
+		}
+		.head_col_three {
+		  width: 30%;
+		}
+		.head_col_three .lgn_head_label {
+		  width: 50%;
+		}
+		.head_col_three .lgn_head_detail {
+		  width: 50%;
+		}
+		.head_col_four {
+		  width: 22%;
+		}
+		.head_col_four .lgn_head_label {
+		  width: 50%;
+		}
+		.head_col_four .lgn_head_detail {
+		  width: 50%;
+		}
+		@media(max-width: 1399px) {
+			.login_lt_logo,
+			.login_lt_title {
+				margin-bottom: 40px;
+			}
+		}
+		@media(min-width: 992px) {
+			.login_lt_sc {
+				max-width: 580px;
+				width: 90%;	
+			}
+		}
+		.frs_lgn_sidebar {
+		  width: 35%;
+		  margin-left: 35px;
+		}
+
+		.frs_lgn_main {
+		  width: calc(60% - 35px);
+		} 
+		.frs_lgn_sc {
+		  background: #FFFFFF;
+		  box-shadow: 0px 2px 15px #00000038;
+		  border-radius: 10px;
+		  padding: 35px;
+		}
+		.frs_lgn_form label {
+		  font-size: 14px;
+		  padding-bottom: 10px;
+		}
+		.frs_lgn_form input.form-control {
+		  height: 52px;
+		}
+		.frs_lgn_form input {
+			color: #333;
+			font-size: 16px;
+
+		}
+		.form-action {
+			margin-top: 25px;
+		}
+		.form-action .btn {
+			width: 100%;
+		}
+		.frs_lgn_sidebar_txt {
+			margin-top: 30px;
+		}
+		.frs_lgn_sidebar_txt h6 {
+			margin-top: 0;
+		}
+		.frs_lgn_sidebar_txt p {
+			font-size: 15px;
+		}

@@ -1,0 +1,49 @@
+#back_top {
+	position: fixed;
+	cursor: pointer;
+	bottom: 35px;
+	right: 35px;
+	z-index: 9;
+}
+
+#back_top .icon  {
+	display: inline-block;
+	width: 40px;
+	height: 40px;
+	line-height: 40px;
+	text-align: center;
+	position: relative;
+	opacity: 1;
+	color: #ffffff;
+	background-color: #111111;
+	-webkit-box-shadow: 0 5px 10px 0 rgba(0, 0, 0, 0.3);
+	-moz-box-shadow: 0 5px 10px 0 rgba(0, 0, 0, 0.3);
+	-ms-box-shadow: 0 5px 10px 0 rgba(0, 0, 0, 0.3);
+	box-shadow: 0 5px 10px 0 rgba(0, 0, 0, 0.3);
+	-webkit-border-radius: 15px;
+	-moz-border-radius: 15px;
+	-ms-border-radius: 15px;
+	border-radius: 15px;
+	-webkit-transition: all 0.5s ease-in-out;
+	-moz-transition: all 0.5s ease-in-out;
+	-ms-transition: all 0.5s ease-in-out;
+	transition: all 0.5s ease-in-out;
+}
+
+#back_top .icon:hover {
+	opacity: 1;
+	color: #ffffff;
+	background-color: #89c640;
+}
+@media(max-width: 575px) {
+	#back_top .icon  {
+		width: 35px;
+		height: 35px;
+		font-size: 16px;
+		line-height: 210%;
+	}
+	#back_top {
+		bottom: 15px;
+		right: 15px;
+	}
+}

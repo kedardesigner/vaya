@@ -1,0 +1,23 @@
+.browser-upgrade {
+	display: none;
+	font-size: 14px;
+	font-weight: 400;
+	line-height: 100%;
+	width: 100%;
+	text-align: center;
+	padding: 13px 0;
+	background: #25aae1;
+	position: fixed;
+	top: 0;
+	z-index: 99999;
+	color: #fff;
+	margin: 0
+}
+
+.browser-upgrade a {
+	color: #a2e1f8
+}
+
+.browser-upgrade a:hover {
+	color: #ffffff
+}
